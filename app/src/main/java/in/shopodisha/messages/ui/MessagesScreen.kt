@@ -51,9 +51,13 @@ internal fun MessagesTheme(content: @Composable () -> Unit) {
 }
 
 @Composable
-internal fun MessagesScreen(openTextApp: (String, String) -> Boolean) {
-    var recipient by remember { mutableStateOf("") }
-    var body by remember { mutableStateOf("") }
+internal fun MessagesScreen(
+    initialRecipient: String,
+    initialBody: String,
+    openTextApp: (String, String) -> Boolean,
+) {
+    var recipient by remember { mutableStateOf(initialRecipient) }
+    var body by remember { mutableStateOf(initialBody) }
     var handoffFailed by remember { mutableStateOf(false) }
     val phoneNumber = singleSmsRecipient(recipient)
     Surface(modifier = Modifier.fillMaxSize()) {
