@@ -46,5 +46,7 @@ dependencies {
     androidTestImplementation(libs.androidx.junit)
     androidTestImplementation(libs.androidx.runner)
     androidTestImplementation(libs.compose.test.junit4)
+    // Use the public InputManager path on API 37.
+    androidTestImplementation(libs.espresso.core)
     debugImplementation(libs.compose.test.manifest)
 }

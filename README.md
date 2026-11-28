@@ -4,7 +4,7 @@
 
 Messages is a planned native Android default SMS app for people who carry separate personal and work phones. It brings SMS from trusted Android devices into one inbox and derives financial activity on-device from available messages.
 
-Phase 1 provides a native Compose foundation. This build opens offline and displays its current development state. Carrier messaging is scheduled for Phase 2. The intended public repository is `messages-android`, the application ID is `in.shopodisha.messages`, and the minimum supported version is Android 10 (API 29). The project uses Apache-2.0. See [LICENSE](LICENSE).
+Phase 1 provides a native Compose foundation. The first Phase 2 slice adds a local SMS draft editor that opens the current texting app with the draft. You send the text from that app. Local carrier send and receive, the inbox and the default-SMS role are still part of the Phase 2 work. The intended public repository is `messages-android`, the application ID is `in.shopodisha.messages`, and the minimum supported version is Android 10 (API 29). The project uses Apache-2.0. See [LICENSE](LICENSE).
 
 ## Open in Android Studio
 

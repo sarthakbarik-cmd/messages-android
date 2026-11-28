@@ -1,5 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">Messages</string>
-    <string name="foundation_notice">SMS features are unavailable in this build.</string>
+    <string name="compose_handoff_notice">Draft a text here, then send it from your current texting app.</string>
+    <string name="recipient_label">Phone number</string>
+    <string name="message_label">Message</string>
+    <string name="open_text_app">Open texting app</string>
+    <string name="text_app_unavailable">Couldn’t open a texting app on this device.</string>
 </resources>

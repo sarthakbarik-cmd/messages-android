@@ -1,5 +1,8 @@
 package `in`.shopodisha.messages
 
+import android.content.ActivityNotFoundException
+import android.content.Intent
+import android.net.Uri
 import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
@@ -13,8 +16,21 @@ class MainActivity : ComponentActivity() {
         enableEdgeToEdge()
         setContent {
             MessagesTheme {
-                MessagesScreen()
+                MessagesScreen(openTextApp = ::openTextApp)
             }
+        }
+    }
+
+    private fun openTextApp(recipient: String, body: String): Boolean {
+        val intent = Intent(Intent.ACTION_SENDTO, Uri.fromParts("smsto", recipient, null))
+            .putExtra("sms_body", body)
+        return try {
+            startActivity(intent)
+            true
+        } catch (_: ActivityNotFoundException) {
+            false
+        } catch (_: SecurityException) {
+            false
         }
     }
 }
